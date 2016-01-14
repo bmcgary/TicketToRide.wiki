@@ -1,6 +1,7 @@
 Welcome to the TicketToRide wiki!
 These are the people
-1. Blaine McGary
+
+* Blaine McGary
 * [Trent Hyer](https://github.com/thyer)
 * Davis Hyer
 * Ray Nelson
