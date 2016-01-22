@@ -1,6 +1,6 @@
-* Blaine McGary
+* [Blaine McGary](https://github.com/bmcgary)
 * [Trent Hyer](https://github.com/thyer)
-* Davis Hyer
+* [Davis Hyer](https://github.com/davishyer)
 * Ray Nelson
 * [Dantley Rogers] (https://github.com/ckbzo)
 * Kenneth George
