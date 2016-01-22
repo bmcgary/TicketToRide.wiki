@@ -1,2 +1,1 @@
 1. [Spreadsheet View] (https://docs.google.com/spreadsheets/d/17X6HHH2WZZXci9vfeW3ZRZMiQSxNQ5NvI51BQOdP5ig/edit?usp=sharing)
-2. [lucid chart view] (https://www.lucidchart.com/documents/edit/416a7640-5ad5-4eae-b097-41fc33d8cb2b#)
