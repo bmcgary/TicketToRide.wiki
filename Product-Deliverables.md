@@ -3,3 +3,4 @@
 3. [Requirements Doc](https://github.com/bmcgary/TicketToRide/blob/master/TickettoRiderequirements.pdf)
 4. [Gantt Chart] (https://raw.githubusercontent.com/bmcgary/TicketToRide/master/GanttChart.png)
 5. [Pert Chart] (https://raw.githubusercontent.com/bmcgary/TicketToRide/master/PertChart.png)
+6. 
