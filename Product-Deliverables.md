@@ -4,8 +4,4 @@
 4. [Gantt Chart] (https://raw.githubusercontent.com/bmcgary/TicketToRide/master/GanttChart.png)
 5. [Pert Chart] (https://raw.githubusercontent.com/bmcgary/TicketToRide/master/PertChart.png)
 6. [Design Doc](https://github.com/bmcgary/TicketToRide/blob/master/cs428_design_document_design3.pdf)
-7. Test Spec
-
-    [Client Test Spec] (https://github.com/bmcgary/TicketToRide/blob/master/cs428_test_spec.pdf)
-
-    Server Test Spec
+7. [Client Test Spec] (https://github.com/bmcgary/TicketToRide/blob/master/cs428_test_spec.pdf) and Server Test Spec
